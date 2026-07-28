@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An interactive educational website about Malaysia's multicultural society, festivals, food, clothing, and live weather." />
+  <meta name="keywords" content="Malaysia, culture, diversity, Malay, Chinese, Indian, Iban, Kadazan-Dusun, Melanau, festivals, food" />
+  <meta name="author" content="Student Portfolio Project" />
+  <meta property="og:title" content="Malaysia: A Country with Cultural Diversity" />
+  <meta property="og:description" content="Explore Malaysia's cultural groups, festivals, cuisine, clothing, quiz, and live weather." />
+  <meta property="og:type" content="website" />
+  <title>Malaysia: A Country with Cultural Diversity</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Malaysia cultural diversity home">
+        <span class="brand-mark" aria-hidden="true">MY</span>
+        <span>Malaysia Diversity</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="sr-only">Open navigation menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="primary-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#cultures" class="nav-link">Cultures</a></li>
+        <li><a href="#festivals" class="nav-link">Festivals</a></li>
+        <li><a href="#food-clothing" class="nav-link">Food & Clothing</a></li>
+        <li><a href="#explore" class="nav-link">Live Weather</a></li>
+        <li><a href="#quiz" class="nav-link">Quiz</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+      </ul>
+
+      <a class="nav-cta" href="#cultures">Explore Cultures</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <span aria-hidden="true">Theme</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero section observe-section" aria-labelledby="home-title">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="section-inner hero-grid">
+        <article class="hero-copy">
+          <p class="eyebrow">Malaysia cultural awareness</p>
+          <h1 id="home-title">Many Cultures, One Malaysia</h1>
+          <p>
+            Discover the communities, traditions, festivals, food, clothing, and stories that shape
+            Malaysia's multicultural identity.
+          </p>
+          <div class="hero-actions" aria-label="Quick actions">
+            <a class="button primary" href="#cultures">Explore Our Cultures</a>
+            <a class="button secondary" href="#festivals">View Festivals</a>
+          </div>
+        </article>
+
+        <aside class="hero-visual" aria-label="Malaysia diversity highlights">
+          <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1200&q=80" alt="Kuala Lumpur skyline representing modern multicultural Malaysia" />
+          <div class="hero-panel">
+            <div>
+              <strong>6</strong>
+              <span>featured cultural groups</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span>live weather locations</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>vanilla HTML, CSS, JS + jQuery</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="intro-section section observe-section" id="intro" aria-labelledby="intro-title">
+      <div class="section-inner intro-grid">
+        <article class="intro-copy">
+          <p class="eyebrow">A shared national story</p>
+          <h2 id="intro-title">A living blend of languages, faiths, regions, and traditions</h2>
+          <p>
+            Malaysia's diversity is experienced in everyday places: school assemblies, open houses,
+            hawker centres, longhouses, markets, places of worship, family ceremonies, and public festivals.
+            This site introduces selected communities respectfully while recognising that Malaysia's identity
+            includes many more indigenous and minority voices.
+          </p>
+        </article>
+        <div class="facts-panel" aria-label="Interactive Malaysia facts">
+          <button class="fact-item" type="button">
+            <strong>Respect</strong>
+            <span>Learn cultures through real people, not stereotypes.</span>
+          </button>
+          <button class="fact-item" type="button">
+            <strong>Language</strong>
+            <span>Bahasa Melayu connects communities while many mother tongues continue to thrive.</span>
+          </button>
+          <button class="fact-item" type="button">
+            <strong>Open House</strong>
+            <span>Festive hospitality often turns celebration into shared civic life.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-nav section">
+      <div class="section-inner">
+        <h2>Start Exploring</h2>
+        <div class="quick-grid" id="quick-links"></div>
+      </div>
+    </section>
+
+    <section id="cultures" class="section observe-section" aria-labelledby="cultures-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">People and heritage</p>
+          <h2 id="cultures-title">Cultural Groups</h2>
+          <p>
+            These cards introduce selected communities. Malaysia also includes many other Orang Asli,
+            Bumiputera Sabah and Sarawak, Peranakan, Eurasian, Sikh, Thai, Portuguese Settlement,
+            and minority communities.
+          </p>
+        </div>
+
+        <div class="search-panel">
+          <div class="tool-row" role="search">
+            <label for="culture-search">Search cultural content</label>
+            <div class="search-wrap">
+              <span aria-hidden="true">Search</span>
+              <input id="culture-search" type="search" placeholder="Search cultures, festivals, or traditions..." autocomplete="off" />
+              <button class="clear-search" type="button">Clear</button>
+            </div>
+            <p class="result-count" id="culture-result-count" aria-live="polite"></p>
+          </div>
+          <div class="filter-bar culture-filter-bar" aria-label="Culture region filters">
+            <button class="chip active" type="button" data-culture-filter="all">All cultures</button>
+            <button class="chip" type="button" data-culture-filter="Peninsular">Peninsular Malaysia</button>
+            <button class="chip" type="button" data-culture-filter="Sabah">Sabah</button>
+            <button class="chip" type="button" data-culture-filter="Sarawak">Sarawak</button>
+            <button class="chip" type="button" data-culture-filter="Indigenous">Indigenous communities</button>
+          </div>
+        </div>
+
+        <div class="card-grid culture-grid" id="culture-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="festivals" class="section section-tinted observe-section" aria-labelledby="festivals-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Shared celebrations</p>
+          <h2 id="festivals-title">Festivals and Traditions</h2>
+          <p>Filter celebrations by community, then bookmark festivals you want to remember.</p>
+        </div>
+
+        <div class="filter-bar" aria-label="Festival filters">
+          <button class="chip active" type="button" data-festival-filter="all">All</button>
+          <button class="chip" type="button" data-festival-filter="Malay">Malay</button>
+          <button class="chip" type="button" data-festival-filter="Chinese">Chinese</button>
+          <button class="chip" type="button" data-festival-filter="Indian">Indian</button>
+          <button class="chip" type="button" data-festival-filter="Iban">Iban</button>
+          <button class="chip" type="button" data-festival-filter="Kadazan-Dusun">Kadazan-Dusun</button>
+          <button class="chip" type="button" data-festival-filter="Melanau">Melanau</button>
+        </div>
+
+        <div class="card-grid festival-grid" id="festival-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="food-clothing" class="section observe-section" aria-labelledby="food-clothing-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Taste and identity</p>
+          <h2 id="food-clothing-title">Food and Traditional Clothing</h2>
+          <p>Use the controls to compare dishes and clothing across groups and regions.</p>
+        </div>
+
+        <div class="filter-panel">
+          <div class="tab-list" role="tablist" aria-label="Food and clothing categories">
+            <button class="tab-button active" type="button" role="tab" aria-selected="true" data-category-filter="all">All</button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-category-filter="Food">Food</button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-category-filter="Clothing">Clothing</button>
+          </div>
+          <label for="group-filter">Group</label>
+          <select id="group-filter">
+            <option value="all">All groups</option>
+          </select>
+        </div>
+
+        <div class="mosaic-grid" id="food-clothing-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="explore" class="section section-tinted observe-section" aria-labelledby="explore-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Open-Meteo API</p>
+          <h2 id="explore-title">Explore Malaysia Live Weather</h2>
+          <p>
+            Live current weather is loaded for Kuala Lumpur, Penang, Kuching, and Kota Kinabalu.
+            If the API is unavailable, fallback data keeps the layout usable.
+          </p>
+        </div>
+
+        <div class="weather-actions">
+          <button class="button primary" type="button" id="refresh-weather">Refresh Weather</button>
+          <p id="weather-status" role="status" aria-live="polite">Weather has not loaded yet.</p>
+        </div>
+
+        <div class="weather-grid" id="weather-grid"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section observe-section" aria-labelledby="quiz-title">
+      <div class="section-inner quiz-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive quiz</p>
+          <h2 id="quiz-title">How much do you know about Malaysian culture?</h2>
+          <p>Your current quiz score is saved for this session. Your best score is saved on this device.</p>
+        </div>
+
+        <article class="quiz-card" id="quiz-card" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="about" class="section section-tinted observe-section" aria-labelledby="about-title">
+      <div class="section-inner about-grid">
+        <article>
+          <p class="eyebrow">About and sources</p>
+          <h2 id="about-title">Educational Purpose</h2>
+          <p>
+            This website is designed for learning and portfolio demonstration. Cultural summaries are introductory,
+            so visitors should consult community voices, museums, official tourism material, and academic sources
+            for deeper research.
+          </p>
+          <ul class="source-list">
+            <li>Open-Meteo API for live weather data.</li>
+            <li>Tourism Malaysia and state tourism materials for general cultural context.</li>
+            <li>Encyclopaedia and museum-style references for introductory heritage descriptions.</li>
+            <li>Images are loaded from Unsplash using descriptive alternative text.</li>
+          </ul>
+        </article>
+
+        <article class="storage-note">
+          <h3>Browser Storage Used</h3>
+          <p><strong>localStorage:</strong> theme choice, favorite groups/festivals, and best quiz score.</p>
+          <p><strong>sessionStorage:</strong> quiz progress, current score, last viewed section, and scroll position.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="awareness-section section observe-section" id="awareness" aria-labelledby="awareness-title">
+      <div class="section-inner awareness-card">
+        <p class="eyebrow">Cultural awareness message</p>
+        <h2 id="awareness-title">Diversity is strongest when it is practised with curiosity and respect.</h2>
+        <p>
+          Ask before borrowing cultural symbols, credit communities accurately, avoid reducing people to costumes
+          or food, and remember that cultures continue to change through everyday Malaysian life.
+        </p>
+      </div>
+    </section>
+
+    <section id="feedback" class="section observe-section" aria-labelledby="feedback-title">
+      <div class="section-inner feedback-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Form validation</p>
+          <h2 id="feedback-title">Send Feedback</h2>
+          <p>Share a short comment about the site. Validation runs in the browser before submission.</p>
+        </div>
+
+        <form id="feedback-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" />
+            <small class="error-message" id="name-error"></small>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <small class="error-message" id="email-error"></small>
+          </div>
+
+          <div class="form-field">
+            <label for="rating">Rating</label>
+            <select id="rating" name="rating" required>
+              <option value="">Choose a rating</option>
+              <option value="5">5 - Excellent</option>
+              <option value="4">4 - Good</option>
+              <option value="3">3 - Fair</option>
+              <option value="2">2 - Needs improvement</option>
+              <option value="1">1 - Poor</option>
+            </select>
+            <small class="error-message" id="rating-error"></small>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <small class="error-message" id="message-error"></small>
+          </div>
+
+          <button class="button primary" type="submit">Submit Feedback</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="info-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-panel" tabindex="-1">
+      <button class="icon-button modal-close" type="button" data-close-modal aria-label="Close details">X</button>
+      <div id="modal-content"></div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home" aria-label="Back to Malaysia Diversity home">
+          <span class="brand-mark" aria-hidden="true">MY</span>
+          <span>Malaysia Diversity</span>
+        </a>
+        <p>A student-built educational website promoting respectful awareness of Malaysia's multicultural society.</p>
+      </div>
+      <nav aria-label="Footer quick links">
+        <h2>Quick Links</h2>
+        <a href="#cultures">Cultures</a>
+        <a href="#festivals">Festivals</a>
+        <a href="#food-clothing">Food & Clothing</a>
+        <a href="#explore">Live Weather</a>
+      </nav>
+      <nav aria-label="Footer project links">
+        <h2>Project</h2>
+        <a href="#quiz">Quiz</a>
+        <a href="#about">Sources</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#main-content">Accessibility</a>
+      </nav>
+      <button class="back-to-top" type="button">Back to top</button>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Malaysia Diversity Educational Website. Built with HTML5, CSS3, JavaScript, and jQuery.</p>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
